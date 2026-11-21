@@ -1552,5 +1552,52 @@
       "image_url": "https://thechanonline.com/dish_photo.php?id=309",
       "category": "기본 메뉴"
     }
+  ],
+  "11월 25일": [
+    {
+      "name": "소고기 육전",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=206",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "야채 굴무침",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=864",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "목살 불고기",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=27",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "불고기 비빔밥 재료",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=358",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "식혜",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=856",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "어묵 잡채",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=909",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "소고기 탕국",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=911",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "전주 콩나물 해장국",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=912",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "동치미",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=910",
+      "category": "기본 메뉴"
+    }
   ]
 }
