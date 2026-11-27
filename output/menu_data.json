@@ -1599,5 +1599,52 @@
       "image_url": "https://thechanonline.com/dish_photo.php?id=910",
       "category": "기본 메뉴"
     }
+  ],
+  "12월 2일": [
+    {
+      "name": "야채전 반죽",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=123",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "돼지갈비",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=870",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "충무김밥 재료",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=773",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "오이 소박이",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=628",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "양념 게장",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=916",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "돈까스",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=3",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "소고기 샤브샤브",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=915",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "돼지국밥",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=914",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "메추리알 장조림",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=913",
+      "category": "기본 메뉴"
+    }
   ]
 }
