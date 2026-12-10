@@ -1693,5 +1693,52 @@
       "image_url": "https://thechanonline.com/dish_photo.php?id=923",
       "category": "기본 메뉴"
     }
+  ],
+  "12월 16일": [
+    {
+      "name": "쟁반 비빔국수",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=173",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "설렁탕",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=536",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "홍진미채 무침",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=328",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "동치미",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=910",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "술빵",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=395",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "수육 재료",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=929",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "육개장",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=927",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "새우 애호박 무침",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=926",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "소고기 콩나물 간장 비빔밥",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=928",
+      "category": "기본 메뉴"
+    }
   ]
 }
