@@ -1740,5 +1740,47 @@
       "image_url": "https://thechanonline.com/dish_photo.php?id=928",
       "category": "기본 메뉴"
     }
+  ],
+  "12월 23일": [
+    {
+      "name": "토핑 유부초밥 재료",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=935",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "도토리묵 무침",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=937",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "모듬 까츠 & 소스",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=933",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "샐러드 & 소스",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=931",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "간장 목살구이",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=932",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "순살 닭 야채 볶음",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=930",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "배추말이 전골",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=934",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "잡채",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=936",
+      "category": "기본 메뉴"
+    }
   ]
 }
