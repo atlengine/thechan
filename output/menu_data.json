@@ -1824,5 +1824,52 @@
       "image_url": "https://thechanonline.com/dish_photo.php?id=936",
       "category": "기본 메뉴"
     }
+  ],
+  "1월 6일": [
+    {
+      "name": "돼지갈비",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=945",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "누룽지 삼계탕",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=947",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "새우장",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=943",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "육개장",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=949",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "치킨 우동 볶음",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=950",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "새송이 계란 장조림",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=948",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "두부덮밥",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=946",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "동그랑땡 반죽",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=944",
+      "category": "기본 메뉴"
+    },
+    {
+      "name": "배추김치",
+      "image_url": "https://thechanonline.com/dish_photo.php?id=951",
+      "category": "기본 메뉴"
+    }
   ]
 }
